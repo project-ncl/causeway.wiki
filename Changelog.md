@@ -8,10 +8,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [master-UNRELEASED]
 
 ## [1.6.x-UNRELEASED]
+### Added
+- Add optional scmTag extra field
 
 ## [1.5.0]
 ### Added
-- [NCL-4710] When import of a build is triggered again, import the build with higer revision number.
+- When import of a build is triggered again, import the build with higer revision number.
 
 ## [1.4.2]
 
