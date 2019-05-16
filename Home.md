@@ -1,2 +1,2 @@
 
-[Changelog](https://github.com/project-ncl/dependency-analysis/wiki/Changelog)
+[Changelog](https://github.com/project-ncl/causeway/wiki/Changelog)
