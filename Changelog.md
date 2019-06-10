@@ -6,14 +6,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 
 ## [master-UNRELEASED]
+## [1.7.x-UNRELEASED]
+### Added
+- Add flag for reimporting build with a higer revision, if build is retriggered.
 
-## [1.6.x-UNRELEASED]
+## [1.6.x]
 ### Added
 - Add optional scmTag extra field
 
 ## [1.5.0]
 ### Added
-- When import of a build is triggered again, import the build with higer revision number.
+- When the import of a build is triggered again, import the build with a higer revision number.
 
 ## [1.4.2]
 
@@ -41,16 +44,16 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [1.3.0]
 ### Added
 - Add new endpoint for single build push
-- Add new endpoint for untaging builds
+- Add new endpoint for untagging builds
 - Add release script for easier releases
 
 ### Changed
 - Improved error handling and reporting
 - Censor security token in toString
-- Blacklisted artifacts in milestone are not pushed to Koji
+- Blacklisted artifacts in a milestone are not pushed to Koji
 
 ### Deprecated
-- Milestone import process (maybe to be replaced by single build aproach, maybe to return)
+- Milestone import process (maybe to be replaced by single build approach, maybe to return)
 
 ### Fixed
 - Fix push of builds with several same-filename files
