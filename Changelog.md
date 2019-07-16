@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 
 ## [master-UNRELEASED]
-## [1.7.x-UNRELEASED]
+## [1.7.0]
 ### Added
 - Add flag for reimporting build with a higer revision, if build is retriggered.
 
