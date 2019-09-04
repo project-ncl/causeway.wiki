@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [1.7.0]
 ### Added
-- Add flag for reimporting build with a higer revision, if build is retriggered.
+- Add flag for reimporting build with a higher revision, if a build is retriggered.
 
 ## [1.6.x]
 ### Added
@@ -25,7 +25,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [1.5.0]
 ### Added
-- When the import of a build is triggered again, import the build with a higer revision number.
+- When the import of a build is triggered again, import the build with a higher revision number.
 
 ## [1.4.2]
 
@@ -62,7 +62,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Blacklisted artifacts in a milestone are not pushed to Koji
 
 ### Deprecated
-- Milestone import process (maybe to be replaced by single build approach, maybe to return)
+- Milestone import process (maybe to be replaced by a single build approach, maybe to return)
 
 ### Fixed
 - Fix push of builds with several same-filename files
