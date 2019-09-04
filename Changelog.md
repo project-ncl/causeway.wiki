@@ -6,6 +6,15 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 
 ## [master-UNRELEASED]
+
+## [1.7.2]
+### Fixed
+- Updated to new version of Kojiji, to fix race condition issues resulting in "No such file" errors.
+
+## [1.7.1]
+### Fixed
+- When one build import would fail in Milestone push, all other builds would fail too.
+
 ## [1.7.0]
 ### Added
 - Add flag for reimporting build with a higer revision, if build is retriggered.
