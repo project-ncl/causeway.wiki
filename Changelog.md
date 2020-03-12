@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 
 ## [master-UNRELEASED]
+
+
+## [1.8.0]
 ### Added
 - Improved logging messages 
 
